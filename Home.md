@@ -65,15 +65,15 @@ No. | Name | Link | author | update time
 
 ### 【5】测试
 
-No. | Name | Link | update time
-----|------|------| ---
+No. | Name | Link | author | update time
+----|------|------|--------|----
 5.1 | 模拟 | [[查看](5.1)] | By Linkaizhi,Xinhaitao | `----/--/-- --:--`
 5.2 | 压力 | [[查看](5.2)] | By Linkaizhi,Xinhaitao | `----/--/-- --:--`
 
 ### 【6】环境
 
-No. | Name | Link | update time
-----|------|------| -----
+No. | Name | Link | author | update time
+----|------|------|--------|----
 6.1 | 服务器 | [[查看](6.1)] | By Xinhaiao | `----/--/-- --:--`
 6.2 | 数据库 | [[查看](6.2)] | By Fenglixin,Zhaojia | `----/--/-- --:--`
 6.3 | 代理 | [[查看](6.3)] | By Zhaojia | `----/--/-- --:--`
