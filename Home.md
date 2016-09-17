@@ -7,7 +7,7 @@
 No. | Name | ink | author
 ----|----|----|----
 1.1 | 第三方接口 | [[查看](1.1)] | By Xinhaitao
-1.2 | C++ to JAVA接口 | [[查看](1.2)] | By Fenglx
+1.2 | C++ to JAVA接口 | [[查看](1.2)] | By Fenglixin
 1.3 | JAVA to JS接口 | [[查看](1.3)] | By Zhaojia
 
 ### 【2】数据库
