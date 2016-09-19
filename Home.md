@@ -84,4 +84,4 @@ No. | Name | Link | author | update time
 
 No. | Name | Link | author | update time
 ----|------|------|--------|----
-7.1 | 功能框架描述 | [[查看](7.1)] | By Xinhaiao | `----/--/-- --:--`
+7.1 | 功能框架描述 | [[查看](7.1)] | By Xinhaiao | `2016/09/19 13:45`
