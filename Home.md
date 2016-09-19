@@ -79,3 +79,9 @@ No. | Name | Link | author | update time
 6.3 | 代理 | [[查看](6.3)] | By Zhaojia | `----/--/-- --:--`
 6.4 | 代码仓库 | [[查看](6.4)] | By Zhaojia,Xinhaitao | `----/--/-- --:--`
 6.5 | 技术栈 | [[查看](6.5)] | By Xinhaitao | `2016/09/17 15:37`
+
+### 【7】后台管理系统
+
+No. | Name | Link | author | update time
+----|------|------|--------|----
+7.1 | 功能框架描述 | [[查看](7.1)] | By Xinhaiao | `----/--/-- --:--`
